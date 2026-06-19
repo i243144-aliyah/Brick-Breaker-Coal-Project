@@ -1,0 +1,12 @@
+
+configuration path for dosbox.config:
+    C:\Users\Aliyah_NB\AppData\Local\DOSBox
+
+run command:
+with mounting: "C:\Program Files (x86)\DOSBox-0.74-3\DOSBox.exe" -c "mount c C:\MASM" -c "c:" -c "masm test.asm;" -c "link test;" -c "test.exe"
+without mounting: & "C:\Program Files (x86)\DOSBox-0.74-3\DOSBox.exe" -c "c:" -c "masm main.asm;" -c "link main;" -c "main.exe"\
+
+run command in dosbox (run in sequence): 
+1. masm file_name.asm
+2. link.exe file_name.obj
+3. file_name.exe
